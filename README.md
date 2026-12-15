@@ -35,8 +35,8 @@ I build Android apps with **Kotlin and Jetpack Compose** in Cairo, Egypt. At [**
 
 <a href="https://github.com/mahmmedn19?tab=repositories">
   <picture>
-    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/mobile.svg?v=2">
-    <img width="100%" src="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/overview.svg?v=2" alt="GitHub activity, public repositories, stars, followers and primary programming languages">
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/refs/heads/profile-stats/mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/refs/heads/profile-stats/overview.svg" alt="GitHub activity, public repositories, stars, followers and primary programming languages">
   </picture>
 </a>
 
