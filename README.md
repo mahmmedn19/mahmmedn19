@@ -1,4 +1,4 @@
-[![Mohamed Naser · Mobile Engineer · Android and Kotlin Multiplatform](./assets/cover.svg)](https://monaser.vercel.app/)
+[![Mohamed Naser · Mobile Engineer · Android and Kotlin Multiplatform](https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/main/assets/cover.svg?v=mobile-2)](https://monaser.vercel.app/)
 
 <p align="center">
   <a href="https://monaser.vercel.app/"><img src="./assets/portfolio.svg" alt="Portfolio" height="38"></a>
