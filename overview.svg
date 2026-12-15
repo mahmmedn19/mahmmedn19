@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 244" width="880" height="244" font-family="Segoe UI,Arial,sans-serif" role="img">
+<title>Contributions 946, Public repos 46, Stars earned 25, Followers 65</title>
+<desc>Contributions in the last year. Stars and primary languages count owned public repositories excluding forks. Repositories with no primary language are omitted from the language bar.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1b212e"/><stop offset="1" stop-color="#12161e"/></linearGradient></defs>
+<rect width="880" height="244" rx="18" fill="url(#bg)"/>
+<g transform="translate(69.5 37)" fill="none" stroke="#57e2ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></g>
+<text x="105.5" y="61" fill="#f9fafb" font-size="36" font-weight="700" text-anchor="start">946</text>
+<text x="119" y="89" fill="#d7dce7" font-size="17" font-weight="500" text-anchor="middle">Contributions</text>
+<path d="M226 28v60" stroke="#394252"/>
+<g transform="translate(293.5 37)" fill="none" stroke="#83baff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17H7a3 3 0 0 0 0 6h12V17ZM4 20V5a3 3 0 0 1 3-3h12v15M8 6h6"/></g>
+<text x="329.5" y="61" fill="#f9fafb" font-size="36" font-weight="700" text-anchor="start">46</text>
+<text x="333" y="89" fill="#d7dce7" font-size="17" font-weight="500" text-anchor="middle">Public repos</text>
+<path d="M440 28v60" stroke="#394252"/>
+<g transform="translate(507.5 37)" fill="none" stroke="#ffd077" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"/></g>
+<text x="543.5" y="61" fill="#f9fafb" font-size="36" font-weight="700" text-anchor="start">25</text>
+<text x="547" y="89" fill="#d7dce7" font-size="17" font-weight="500" text-anchor="middle">Stars earned</text>
+<path d="M654 28v60" stroke="#394252"/>
+<g transform="translate(721.5 37)" fill="none" stroke="#cf9fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M12.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M17 3.3a4 4 0 0 1 0 7.4 M22 21v-2a4 4 0 0 0-3-3.9"/></g>
+<text x="757.5" y="61" fill="#f9fafb" font-size="36" font-weight="700" text-anchor="start">65</text>
+<text x="761" y="89" fill="#d7dce7" font-size="17" font-weight="500" text-anchor="middle">Followers</text>
+<path d="M30 118H850" stroke="#394252"/>
+<text x="30" y="150" fill="#f6f8fa" font-size="19" font-weight="650" text-anchor="start">Primary languages</text>
+<text x="850" y="150" fill="#b4bfce" font-size="16" font-weight="500" text-anchor="end">33 original repos</text>
+<clipPath id="bar"><rect x="30" y="166" rx="6" width="820" height="12"/></clipPath>
+<rect clip-path="url(#bar)" x="30" y="166" width="668.9090909090909" height="12" fill="#b893ff"/>
+<circle cx="36" cy="206" r="5.5" fill="#b893ff"/>
+<text x="50" y="212" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="start">Kotlin  81.8%</text>
+<rect clip-path="url(#bar)" x="700.9090909090909" y="166" width="97.39393939393939" height="12" fill="#ff9b64"/>
+<circle cx="241" cy="206" r="5.5" fill="#ff9b64"/>
+<text x="255" y="212" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="start">Java  12.1%</text>
+<rect clip-path="url(#bar)" x="800.3030303030303" y="166" width="22.848484848484848" height="12" fill="#43d5ec"/>
+<circle cx="446" cy="206" r="5.5" fill="#43d5ec"/>
+<text x="460" y="212" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="start">Dart  3.0%</text>
+<rect clip-path="url(#bar)" x="825.1515151515151" y="166" width="24.848484848484848" height="12" fill="#ffdf67"/>
+<circle cx="651" cy="206" r="5.5" fill="#ffdf67"/>
+<text x="665" y="212" fill="#e2e8f0" font-size="17" font-weight="600" text-anchor="start">JavaScript  3.0%</text>
+</svg>
