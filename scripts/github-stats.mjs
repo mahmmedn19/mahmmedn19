@@ -21,6 +21,13 @@ const [user, calendar] = await Promise.all([
   read(api),
   read("https://github.com/users/" + owner + "/contributions", false),
 ]);
+// GitHub's rendered profile and its public API can show different totals.
+// Prefer the number visitors actually see. Fall back to the API if the markup changes.
+const profile = await read("https://github.com/" + owner, false).catch(() => "");
+const followerLink = profile.split("?tab=followers\"")[1]?.split("</a>")[0] ?? "";
+const displayCount = followerLink.match(/<span\b[^>]*>\s*([\d,]+)\s*<\/span>/i);
+const followers = displayCount ? Number(displayCount[1].replaceAll(",", "")) : user.followers;
+
 const matches = calendar.match(/([\d,]+)\s+contributions?\s+in the last year/i);
 if (!matches) throw new Error("Public contribution calendar unavailable. Keeping the previous card.");
 const year = Number(matches[1].replaceAll(",", ""));
@@ -31,7 +38,7 @@ for (let page = 1; ; page++) {
   if (batch.length < 100) break;
 }
 if (repositories.length !== user.public_repos || !repositories.length ||
-    ![user.followers, year].every(Number.isSafeInteger)) throw new Error("Incomplete GitHub data");
+    ![followers, year].every(Number.isSafeInteger)) throw new Error("Incomplete GitHub data");
 
 const original = repositories.filter(r => !r.fork);
 const stars = original.reduce((sum, repo) => sum + repo.stargazers_count, 0);
@@ -49,7 +56,7 @@ const metrics = [
   ["Contributions", year, "#57e2ac", "M2 12h5l3-8 4 16 3-8h5"],
   ["Public repos", user.public_repos, "#83baff", "M19 17H7a3 3 0 0 0 0 6h12V17ZM4 20V5a3 3 0 0 1 3-3h12v15M8 6h6"],
   ["Stars earned", stars, "#ffd077", "M12 2l3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5 1.2-7-5-5 7-1Z"],
-  ["Followers", user.followers, "#cf9fff", "M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M12.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M17 3.3a4 4 0 0 1 0 7.4 M22 21v-2a4 4 0 0 0-3-3.9"],
+  ["Followers", followers, "#cf9fff", "M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M12.5 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0 M17 3.3a4 4 0 0 1 0 7.4 M22 21v-2a4 4 0 0 0-3-3.9"],
 ];
 const esc = s => String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
 const text = (x,y,value,size,fill="#f5f7fb",weight=500,align="start") =>
@@ -100,4 +107,4 @@ await mkdir(output,{recursive:true});
 await Promise.all([false,true].map(small =>
   writeFile(join(output, small ? "mobile.svg" : "overview.svg"), card(small))
 ));
-console.log({ year, repos:user.public_repos, stars, followers:user.followers, langs });
+console.log({ year, repos:user.public_repos, stars, followers, langs });

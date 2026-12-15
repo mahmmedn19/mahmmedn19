@@ -10,12 +10,12 @@
 I build Android apps with **Kotlin and Jetpack Compose** in Cairo, Egypt. At [**Trips**](https://monaser.vercel.app/work/trips-app), I built flight search filters and integrated card and wallet payments. The app has **100K+ downloads** on [Google Play](https://play.google.com/store/apps/details?id=com.travelerClub.Trips).
 
 <p align="center">
-  <a href="https://monaser.vercel.app/work/trips-app"><img src="./assets/android.svg" alt="Android" height="30"></a>
-  <a href="https://monaser.vercel.app/work/bismar"><img src="./assets/kotlin.svg" alt="Kotlin" height="30"></a>
-  <a href="https://monaser.vercel.app/work/trips-app"><img src="./assets/jetpackcompose.svg" alt="Jetpack Compose" height="30"></a>
-  <a href="https://monaser.vercel.app/work/happy-software"><img src="./assets/openjdk.svg" alt="Java" height="30"></a>
-  <a href="https://monaser.vercel.app/work/happy-software"><img src="./assets/firebase.svg" alt="Firebase" height="30"></a>
-  <a href="https://monaser.vercel.app/work/honey-mart"><img src="./assets/ktor.svg" alt="Ktor" height="30"></a>
+  <a href="https://monaser.vercel.app/work/trips-app"><img src="./assets/android.svg" alt="Android" height="28"></a>
+  <a href="https://monaser.vercel.app/work/bismar"><img src="./assets/kotlin.svg" alt="Kotlin" height="28"></a>
+  <a href="https://monaser.vercel.app/work/happy-software"><img src="./assets/openjdk.svg" alt="Java" height="28"></a>
+  <a href="https://monaser.vercel.app/work/trips-app"><img src="./assets/jetpackcompose.svg" alt="Jetpack Compose" height="28"></a>
+  <a href="https://monaser.vercel.app/work/happy-software"><img src="./assets/firebase.svg" alt="Firebase" height="28"></a>
+  <a href="https://monaser.vercel.app/work/honey-mart"><img src="./assets/ktor.svg" alt="Ktor" height="28"></a>
 </p>
 
 ### Kotlin Multiplatform in production
@@ -35,8 +35,8 @@ I build Android apps with **Kotlin and Jetpack Compose** in Cairo, Egypt. At [**
 
 <a href="https://github.com/mahmmedn19?tab=repositories">
   <picture>
-    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/mobile.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/overview.svg" alt="GitHub activity, public repositories, stars, followers and primary programming languages">
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/mobile.svg?v=2">
+    <img width="100%" src="https://raw.githubusercontent.com/mahmmedn19/mahmmedn19/profile-stats/overview.svg?v=2" alt="GitHub activity, public repositories, stars, followers and primary programming languages">
   </picture>
 </a>
 
