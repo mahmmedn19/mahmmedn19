@@ -1,0 +1,49 @@
+name: GitHub profile statistics
+on:
+  schedule:
+    - cron: '26 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/github-stats.mjs
+      - .github/workflows/profile-stats.yml
+
+permissions:
+  contents: write
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    if: github.repository == 'mahmmedn19/mahmmedn19' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read the public profile
+        run: node scripts/github-stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish the two SVGs on a data-only branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # The default branch and the contribution history stay free of automated edits.
+          git add -- generated/overview.svg generated/mobile.svg
+          tree=$(git write-tree --prefix=generated/)
+          parents=()
+          branch=refs/heads/profile-stats
+          if git ls-remote --exit-code origin "$branch" >/dev/null; then
+            git fetch --no-tags --depth=1 origin "$branch"
+            if [ "$(git rev-parse 'FETCH_HEAD^{tree}')" = "$tree" ]; then
+              echo 'The current cards already match GitHub.'
+              exit 0
+            fi
+            parents=(-p FETCH_HEAD)
+          fi
+          commit=$(git commit-tree "$tree" "${parents[@]}" -m 'Refresh public profile statistics')
+          git push origin "$commit:$branch"
