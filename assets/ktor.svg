@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="34" viewBox="0 0 81 34" role="img" aria-label="Ktor">
+  <!-- Logo via Simple Icons, CC0 · https://simpleicons.org -->
+  <defs><linearGradient id="ktor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fa5980"/><stop offset="0.5" stop-color="#c06bfc"/><stop offset="1" stop-color="#4395ff"/></linearGradient></defs>
+  <rect width="81" height="34" rx="8" fill="#1d2330"/>
+  <g transform="translate(10 7) scale(.83333)"><path fill="url(#ktor)" d="M8 0 0 8l8 8V8h8zm8 8v8H8l8 8 8-8z"/></g>
+  <text x="37" y="22.1" fill="#e5eaf1" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="14.5">Ktor</text>
+</svg>

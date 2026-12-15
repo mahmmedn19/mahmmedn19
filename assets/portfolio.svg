@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="40" viewBox="0 0 121 40" role="img" aria-label="Portfolio">
+  <rect x=".5" y=".5" width="120" height="39" rx="10" stroke="#394150" fill="#1b202a"/>
+  <g transform="translate(12 9) scale(.91667)"><rect x="0" y="0" width="24" height="24" rx="6" fill="#db521a"/><g transform="scale(.375)"><path d="M11 43.2V21.7Q11 17.2 14.2 20.6L22 29.2L29.8 20.6Q33 17.2 33 21.7V35.2A10 10 0 1 0 53 35.2A10 10 0 1 0 33 35.2" fill="none" stroke="white" stroke-width="6" stroke-linecap="round"/><path d="M41.4 32.2L39.4 38.2M44.4 33L47 35.2L44.4 37.4" fill="none" stroke="white" stroke-width="2.8" stroke-linecap="round"/></g></g>
+  <text x="43" y="25.5" fill="#f6f8fb" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="15">Portfolio</text>
+</svg>
